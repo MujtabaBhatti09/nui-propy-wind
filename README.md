@@ -1,8 +1,12 @@
 # nui-propy-wind
 
-Tailwind-style utility props for [NitroUI](https://github.com/margelo/nitro-ui). You write `p="4" bg="blue.500" rounded="xl"` instead of hand-building `layout` and `style` objects. Every prop autocompletes in your editor (Ctrl+Space).
+Tailwind-style utility props for [NitroUI](https://nitro-ui.com). You write `p="4" bg="blue.500" rounded="xl"` instead of hand-building `layout` and `style` objects. Every prop autocompletes in your editor (Ctrl+Space).
 
 It is the NitroUI version of [`rn-propy-wind`](https://github.com/MujtabaBhatti09/rn-propy-wind). It uses the same tokens and prop names, so React Native screens port with minimal changes.
+
+
+> **New to NitroUI?** NitroUI is new (December 2026). Read the official docs first:
+> [Docs](https://nitro-ui.com/docs) · [Installation](https://nitro-ui.com/docs/installation) · [Layout](https://nitro-ui.com/docs/layout) · [Gestures](https://nitro-ui.com/docs/gestures) · [Animations](https://nitro-ui.com/docs/animations)
 
 ```bash
 bun add nui-propy-wind        # or npm i nui-propy-wind

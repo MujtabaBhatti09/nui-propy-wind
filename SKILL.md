@@ -57,3 +57,5 @@ import { SafeBox, ScrollBox, Row, Col, Text, Pressable, Img, GradientButton, Box
 - `nui-propy-motion`: animations
 - `nui-propy-components`: ready-made UI
 - `nui-propy-icons`: icons
+
+Official NitroUI docs (check here for any API not covered above): https://nitro-ui.com/docs
