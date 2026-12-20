@@ -1,0 +1,22 @@
+{
+  "name": "nui-propy-wind",
+  "version": "0.1.0",
+  "description": "Tailwind-style utility props for NitroUI: Box, Row, Col, Text, Pressable, ScrollBox, SafeBox, Img, GradientBox with full Ctrl+Space token IntelliSense.",
+  "license": "MIT",
+  "author": "Mujtaba Bhatti",
+  "repository": { "type": "git", "url": "git+https://github.com/MujtabaBhatti09/nui-propy-wind.git" },
+  "homepage": "https://github.com/MujtabaBhatti09/nui-propy-wind#readme",
+  "bugs": "https://github.com/MujtabaBhatti09/nui-propy-wind/issues",
+  "keywords": ["nitro-ui", "nitroui", "tailwind", "utility-props", "styled", "react", "propy"],
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.mjs", "require": "./dist/index.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "SKILL.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": { "build": "tsup src/index.ts --format cjs,esm --dts --clean --external react --external nitro-ui-renderer", "typecheck": "tsc --noEmit" },
+  "peerDependencies": { "nitro-ui-renderer": ">=0.6.0", "react": ">=19" }
+}
