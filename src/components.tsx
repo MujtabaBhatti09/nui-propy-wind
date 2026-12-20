@@ -221,7 +221,7 @@ export function GradientBox({ colors, ...props }: GradientBoxProps) {
 
 // ─── GradientButton ───────────────────────────────────────────────────────────
 
-export type GradientButtonProps = PressableComponentProps & {
+export type GradientButtonProps = Omit<PressableComponentProps, 'left' | 'right'> & {
   title?: string;
   colors?: readonly ColorValue[];
   textColor?: ColorValue;
